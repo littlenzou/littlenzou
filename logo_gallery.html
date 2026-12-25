@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <!-- SECURITY: restrict what the page may load, limit referrer leakage -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests" />
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; upgrade-insecure-requests" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
 <title>Logo Design Gallery | LITTLE NZOU Creative Studio</title>
 <meta name="description" content="Explore selected brand identity and logo design projects by Little Nzou Creative Studio for businesses across the UAE." />
@@ -458,7 +458,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
     <div class="gallery-grid">
 
       <!-- 1. April Media -->
-      <div class="gallery-card" onclick="openModal('April Media.png', 'April Media — Logo Design')">
+      <div class="gallery-card" data-caption="April Media — Logo Design">
         <div class="card-img-wrap">
           <img src="April Media.png" alt="April Media Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -467,7 +467,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 2. Biskop Media -->
-      <div class="gallery-card" onclick="openModal('Biskop Media.png', 'Biskop Media — Brand Mark')">
+      <div class="gallery-card" data-caption="Biskop Media — Brand Mark">
         <div class="card-img-wrap">
           <img src="Biskop Media.png" alt="Biskop Media Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -476,7 +476,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 3. Blue Republic -->
-      <div class="gallery-card" onclick="openModal('Blue Republic.png', 'Blue Republic — Corporate Logo')">
+      <div class="gallery-card" data-caption="Blue Republic — Corporate Logo">
         <div class="card-img-wrap">
           <img src="Blue Republic.png" alt="Blue Republic Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -485,7 +485,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 4. Breakfast Basket -->
-      <div class="gallery-card" onclick="openModal('Breakfast Basket.png', 'Breakfast Basket — F&B Brand Mark')">
+      <div class="gallery-card" data-caption="Breakfast Basket — F&amp;B Brand Mark">
         <div class="card-img-wrap">
           <img src="Breakfast Basket.png" alt="Breakfast Basket Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -494,7 +494,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 5. Colt Express -->
-      <div class="gallery-card" onclick="openModal('Colt Express.png', 'Colt Express — Logistics Logo')">
+      <div class="gallery-card" data-caption="Colt Express — Logistics Logo">
         <div class="card-img-wrap">
           <img src="Colt Express.png" alt="Colt Express Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -503,7 +503,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 6. LinnLin's Online Store -->
-      <div class="gallery-card" onclick="openModal('LinnLin\'s Online Store.png', 'LinnLin\'s Online Store — E-commerce Brand')">
+      <div class="gallery-card" data-caption="LinnLin's Online Store — E-commerce Brand">
         <div class="card-img-wrap">
           <img src="LinnLin's Online Store.png" alt="LinnLin's Online Store Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -512,7 +512,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 7. Mustard Seed -->
-      <div class="gallery-card" onclick="openModal('Mustard Seed.png', 'Mustard Seed — Brand Identity')">
+      <div class="gallery-card" data-caption="Mustard Seed — Brand Identity">
         <div class="card-img-wrap">
           <img src="Mustard Seed.png" alt="Mustard Seed Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -521,7 +521,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 8. Quantum Chemicals -->
-      <div class="gallery-card" onclick="openModal('Quantum Chemicals.png', 'Quantum Chemicals — Corporate Mark')">
+      <div class="gallery-card" data-caption="Quantum Chemicals — Corporate Mark">
         <div class="card-img-wrap">
           <img src="Quantum Chemicals.png" alt="Quantum Chemicals Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -530,7 +530,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 9. Royal Engines -->
-      <div class="gallery-card" onclick="openModal('Royal Engines.png', 'Royal Engines — Automotive Brand')">
+      <div class="gallery-card" data-caption="Royal Engines — Automotive Brand">
         <div class="card-img-wrap">
           <img src="Royal Engines.png" alt="Royal Engines Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -539,7 +539,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 10. Shona -->
-      <div class="gallery-card" onclick="openModal('Shona.png', 'Shona — Cultural Brand Mark')">
+      <div class="gallery-card" data-caption="Shona — Cultural Brand Mark">
         <div class="card-img-wrap">
           <img src="Shona.png" alt="Shona Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -548,7 +548,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 11. Skyline Leasing -->
-      <div class="gallery-card" onclick="openModal('Skyline Leasing.png', 'Skyline Leasing — Real Estate Logo')">
+      <div class="gallery-card" data-caption="Skyline Leasing — Real Estate Logo">
         <div class="card-img-wrap">
           <img src="Skyline Leasing.png" alt="Skyline Leasing Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -557,7 +557,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 12. The Big Corporation -->
-      <div class="gallery-card" onclick="openModal('The Big Corporation.png', 'The Big Corporation — Corporate Identity')">
+      <div class="gallery-card" data-caption="The Big Corporation — Corporate Identity">
         <div class="card-img-wrap">
           <img src="The Big Corporation.png" alt="The Big Corporation Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -566,7 +566,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 13. The Big Energy Group -->
-      <div class="gallery-card" onclick="openModal('The Big Energy Group.png', 'The Big Energy Group — Logo Design')">
+      <div class="gallery-card" data-caption="The Big Energy Group — Logo Design">
         <div class="card-img-wrap">
           <img src="The Big Energy Group.png" alt="The Big Energy Group Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -575,7 +575,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 14. The Big Tech Electronics -->
-      <div class="gallery-card" onclick="openModal('The Big Tech Electronics.png', 'The Big Tech Electronics — Tech Brand')">
+      <div class="gallery-card" data-caption="The Big Tech Electronics — Tech Brand">
         <div class="card-img-wrap">
           <img src="The Big Tech Electronics.png" alt="The Big Tech Electronics Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -584,7 +584,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 15. Tonsha Stationery Market -->
-      <div class="gallery-card" onclick="openModal('Tonsha Stationery Market.png', 'Tonsha Stationery Market — Retail Brand')">
+      <div class="gallery-card" data-caption="Tonsha Stationery Market — Retail Brand">
         <div class="card-img-wrap">
           <img src="Tonsha Stationery Market.png" alt="Tonsha Stationery Market Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -593,7 +593,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 16. Tribal Tech Electronics -->
-      <div class="gallery-card" onclick="openModal('Tribal Tech Electronics.png', 'Tribal Tech Electronics — Brand Mark')">
+      <div class="gallery-card" data-caption="Tribal Tech Electronics — Brand Mark">
         <div class="card-img-wrap">
           <img src="Tribal Tech Electronics.png" alt="Tribal Tech Electronics Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -601,7 +601,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
         <div class="card-info"><p class="card-tag">Tech Brand</p><h3 class="card-title">Tribal Tech Electronics</h3></div>
       </div>
       <!-- 17. Mukundi Africa -->
-      <div class="gallery-card" onclick="openModal('Mukundi Africa.png', 'Mukundi Africa — Logo Design')">
+      <div class="gallery-card" data-caption="Mukundi Africa — Logo Design">
         <div class="card-img-wrap">
           <img src="Mukundi Africa.png" alt="Mukundi Africa Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -609,7 +609,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
         <div class="card-info"><p class="card-tag">Logo Design</p><h3 class="card-title">Mukundi Africa</h3></div>
       </div>
       <!-- 18. Little Nzou Creative Studio -->
-      <div class="gallery-card" onclick="openModal('Little Nzou Creative Studio.png', 'Little Nzou Creative Studio — Brand Identity')">
+      <div class="gallery-card" data-caption="Little Nzou Creative Studio — Brand Identity">
         <div class="card-img-wrap">
           <img src="Little Nzou Creative Studio.png" alt="Little Nzou Creative Studio Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -617,7 +617,7 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
         <div class="card-info"><p class="card-tag">Studio Identity</p><h3 class="card-title">Little Nzou Creative Studio</h3></div>
       </div>
       <!-- 19. Audrey the Makeup Artist -->
-      <div class="gallery-card" onclick="openModal('Audrey The MUA.png', 'Audrey the Makeup Artist — Beauty Brand Mark')">
+      <div class="gallery-card" data-caption="Audrey the Makeup Artist — Beauty Brand Mark">
         <div class="card-img-wrap">
           <img src="Audrey The MUA.png" alt="Audrey the Makeup Artist Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
@@ -626,9 +626,9 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
       </div>
 
       <!-- 20. In Motion by Little Nzou -->
-      <div class="gallery-card" onclick="openModal(this.querySelector('img').getAttribute('src'), 'In Motion by Little Nzou — Video Brand Logo')">
+      <div class="gallery-card" data-caption="In Motion by Little Nzou — Video Brand Logo">
         <div class="card-img-wrap">
-          <img src="In Motion Website.png" data-alt="In_Motion_Website.png" onerror="if(this.dataset.alt){var a=this.dataset.alt;this.removeAttribute('data-alt');this.src=a}" alt="In Motion by Little Nzou Logo" />
+          <img src="In Motion Website.png" data-alt="In_Motion_Website.png" alt="In Motion by Little Nzou Logo" />
           <div class="card-overlay"><div class="card-view-ring"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></div></div>
         </div>
         <div class="card-info"><p class="card-tag">Video Brand</p><h3 class="card-title">In Motion</h3></div>
@@ -645,9 +645,9 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
 </section>
 
 <!-- LIGHTBOX MODAL -->
-<div class="modal" id="imageModal" onclick="closeModal(event)">
+<div class="modal" id="imageModal">
   <div class="modal-content">
-    <button class="modal-close" onclick="closeModal(event)">&times;</button>
+    <button class="modal-close">&times;</button>
     <img id="modalImg" src="" alt="Expanded View" />
     <div class="modal-caption" id="modalCaption"></div>
   </div>
@@ -680,298 +680,6 @@ footer { background: var(--black); padding: 52px 24px 32px; position: relative; 
   </div>
 </footer>
 
-<script>
-// DOODLE CANVAS
-const canvas = document.getElementById('doodle-canvas');
-const ctx = canvas.getContext('2d');
-let W, H, doodles = [];
-function resize() { W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
-resize();
-window.addEventListener('resize', () => { resize(); initDoodles(); });
-
-const doodleShapes = [
-  (x,y,s,r) => { ctx.save();ctx.translate(x,y);ctx.rotate(r);ctx.beginPath();ctx.roundRect(-s*.7,-s*.5,s*1.4,s,s*.12);ctx.stroke();ctx.beginPath();ctx.arc(0,0,s*.32,0,Math.PI*2);ctx.stroke();ctx.beginPath();ctx.arc(-s*.5,-s*.5,s*.1,0,Math.PI*2);ctx.fill();ctx.restore(); },
-  (x,y,s,r) => { ctx.save();ctx.translate(x,y);ctx.rotate(r);ctx.strokeRect(-s*.65,-s*.38,s*1.3,s*.76);for(let i=-2;i<=2;i++){ctx.fillRect(-s*.45+i*s*.42,-s*.38,s*.13,s*.14);ctx.fillRect(-s*.45+i*s*.42,s*.24,s*.13,s*.14);}ctx.restore(); },
-  (x,y,s,r) => { ctx.save();ctx.translate(x,y);ctx.rotate(r);ctx.beginPath();ctx.moveTo(-s*.6,-s*.3);ctx.bezierCurveTo(-s*.2,s*.6,s*.2,-s*.6,s*.6,s*.3);ctx.stroke();ctx.beginPath();ctx.arc(-s*.6,-s*.3,s*.07,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(s*.6,s*.3,s*.07,0,Math.PI*2);ctx.fill();ctx.restore(); },
-  (x,y,s,r) => { ctx.save();ctx.translate(x,y);ctx.rotate(r);ctx.beginPath();ctx.moveTo(0,-s*.7);ctx.lineTo(s*.38,s*.28);ctx.lineTo(0,s*.65);ctx.lineTo(-s*.38,s*.28);ctx.closePath();ctx.stroke();ctx.beginPath();ctx.moveTo(0,s*.18);ctx.lineTo(0,s*.65);ctx.stroke();ctx.restore(); },
-  (x,y,s,r) => { ctx.save();ctx.translate(x,y);ctx.rotate(r);ctx.beginPath();ctx.arc(0,0,s*.68,0,Math.PI*2);ctx.stroke();ctx.beginPath();ctx.moveTo(-s*.2,-s*.3);ctx.lineTo(s*.42,0);ctx.lineTo(-s*.2,s*.3);ctx.closePath();ctx.stroke();ctx.restore(); },
-  (x,y,s,r) => { ctx.save();ctx.translate(x,y);ctx.rotate(r);for(let i=0;i<3;i++)ctx.strokeRect(-s*.5+i*s*.06,(i-1)*s*.28-s*.08,s,s*.56);ctx.restore(); },
-  (x,y,s,r) => { ctx.save();ctx.translate(x,y);ctx.rotate(r);ctx.beginPath();for(let i=0;i<8;i++){const a=(i/8)*Math.PI*2,r1=i%2===0?s*.5:s*.2;i===0?ctx.moveTo(Math.cos(a)*r1,Math.sin(a)*r1):ctx.lineTo(Math.cos(a)*r1,Math.sin(a)*r1);}ctx.closePath();ctx.stroke();ctx.restore(); },
-  (x,y,s,r) => { ctx.save();ctx.translate(x,y);ctx.rotate(r);ctx.beginPath();ctx.arc(0,0,s*.48,0,Math.PI*2);ctx.stroke();ctx.beginPath();ctx.moveTo(-s*.72,0);ctx.lineTo(s*.72,0);ctx.stroke();ctx.beginPath();ctx.moveTo(0,-s*.72);ctx.lineTo(0,s*.72);ctx.stroke();ctx.restore(); },
-];
-
-function initDoodles() {
-  doodles = [];
-  const count = Math.floor((W*H)/38000);
-  for(let i=0;i<count;i++){
-    doodles.push({
-      x:Math.random()*W, y:Math.random()*H,
-      s:18+Math.random()*38, r:Math.random()*Math.PI*2,
-      vr:(Math.random()-.5)*.003,
-      vy:(Math.random()-.5)*.1, vx:(Math.random()-.5)*.1,
-      shape:doodleShapes[Math.floor(Math.random()*doodleShapes.length)],
-      alpha:.3+Math.random()*.7
-    });
-  }
-}
-initDoodles();
-
-function drawFrame() {
-  ctx.clearRect(0,0,W,H);
-  doodles.forEach(d => {
-    ctx.save();
-    ctx.globalAlpha = d.alpha;
-    ctx.strokeStyle = '#C8A951'; ctx.fillStyle = '#C8A951'; ctx.lineWidth = 1.1;
-    d.shape(d.x,d.y,d.s,d.r);
-    ctx.restore();
-    d.r+=d.vr; d.x+=d.vx; d.y+=d.vy;
-    if(d.x<-70)d.x=W+70; if(d.x>W+70)d.x=-70;
-    if(d.y<-70)d.y=H+70; if(d.y>H+70)d.y=-70;
-  });
-  requestAnimationFrame(drawFrame);
-}
-drawFrame();
-
-// NAV TOGGLE
-const nav = document.getElementById('main-nav');
-window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40));
-const hamburger = document.getElementById('hamburger');
-const navLinks = document.getElementById('nav-links');
-hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
-
-// LIGHTBOX LOGIC
-function openModal(imgSrc, caption) {
-  const modal = document.getElementById('imageModal');
-  document.getElementById('modalImg').src = imgSrc;
-  document.getElementById('modalCaption').innerText = caption;
-  modal.classList.add('open');
-}
-
-function closeModal(e) {
-  if (e.target.id === 'imageModal' || e.target.classList.contains('modal-close')) {
-    document.getElementById('imageModal').classList.remove('open');
-  }
-}
-
-/* ============================================================
-   CURSOR FX — glow cursor, magnetic buttons/links, hero parallax
-   Only runs on fine-pointer (mouse/trackpad) devices, and skips
-   entirely if the user prefers reduced motion.
-   ============================================================ */
-(function initCursorFX() {
-  const canHover = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!canHover || reduceMotion) {
-    const ele = document.getElementById('idle-elephant'); if (ele) ele.remove();
-    return;
-  }
-
-  document.body.classList.add('cursor-fx-on');
-
-  /* ---- 1. Glow cursor ---- */
-  const glow = document.getElementById('cursor-glow');
-  const dot = document.getElementById('cursor-dot');
-  let mouseX = 0, mouseY = 0;      // real cursor position
-  let glowX = 0, glowY = 0;        // eased glow position (trails slightly)
-  let dotX = 0, dotY = 0;          // eased dot position (near-instant)
-  let rafRunning = false;
-
-  function animateCursor() {
-    // glow eases slowly for a soft trailing light
-    glowX += (mouseX - glowX) * 0.09;
-    glowY += (mouseY - glowY) * 0.09;
-    // dot eases fast, feels almost 1:1 with the real cursor
-    dotX += (mouseX - dotX) * 0.35;
-    dotY += (mouseY - dotY) * 0.35;
-
-    glow.style.transform = `translate(${glowX}px, ${glowY}px) translate(-50%, -50%)`;
-    dot.style.transform = `translate(${dotX}px, ${dotY}px) translate(-50%, -50%)`;
-
-    rafRunning = (Math.abs(mouseX - glowX) > 0.1 || Math.abs(mouseY - glowY) > 0.1 || Math.abs(mouseX - dotX) > 0.1 || Math.abs(mouseY - dotY) > 0.1);
-    if (rafRunning) requestAnimationFrame(animateCursor);
-  }
-
-  window.addEventListener('mousemove', e => {
-    mouseX = e.clientX; mouseY = e.clientY;
-    glow.classList.add('active');
-    dot.classList.add('active');
-    if (!rafRunning) { rafRunning = true; requestAnimationFrame(animateCursor); }
-  });
-  window.addEventListener('mouseleave', () => {
-    glow.classList.remove('active');
-    dot.classList.remove('active');
-  });
-
-  // Enlarge the dot over anything clickable, so the cursor itself signals interactivity
-  const hoverTargets = 'a, button, .gallery-card, .card-view-ring, .modal-close';
-  document.querySelectorAll(hoverTargets).forEach(el => {
-    el.addEventListener('mouseenter', () => dot.classList.add('dot-hover'));
-    el.addEventListener('mouseleave', () => dot.classList.remove('dot-hover'));
-  });
-
-  /* ---- 2. Magnetic buttons / links ---- */
-  const MAG_RADIUS = 70;   // px — how far the pull is felt beyond the element edges
-  const MAG_STRENGTH = 0.35; // 0-1 — how much of the offset is applied
-
-  document.querySelectorAll('.magnetic').forEach(el => {
-    el.style.willChange = 'transform';
-    el.style.transition = 'transform 0.15s ease-out';
-
-    el.addEventListener('mousemove', e => {
-      const rect = el.getBoundingClientRect();
-      const relX = e.clientX - (rect.left + rect.width / 2);
-      const relY = e.clientY - (rect.top + rect.height / 2);
-      el.style.transform = `translate(${relX * MAG_STRENGTH}px, ${relY * MAG_STRENGTH}px)`;
-    });
-    el.addEventListener('mouseleave', () => {
-      el.style.transition = 'transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1)'; // slight spring back
-      el.style.transform = 'translate(0, 0)';
-      setTimeout(() => { el.style.transition = 'transform 0.15s ease-out'; }, 350);
-    });
-  });
-
-  /* ---- 3. Hero parallax on scroll ---- */
-  const parallaxEls = Array.from(document.querySelectorAll('[data-parallax]'));
-  const heroSection = document.getElementById('page-header');
-  let ticking = false;
-
-  function updateParallax() {
-    ticking = false;
-    if (!heroSection) return;
-    const heroHeight = heroSection.offsetHeight;
-    const scrollY = window.scrollY;
-    if (scrollY > heroHeight) return; // no need to compute once hero is off-screen
-    const progress = Math.min(scrollY / heroHeight, 1);
-    parallaxEls.forEach(el => {
-      const speed = parseFloat(el.dataset.parallax) || 0.2;
-      const shift = progress * heroHeight * speed * 0.4;
-      // Only transform is touched here (never opacity) so this never
-      // fights with the hero's own fadeUp entrance animation.
-      el.style.transform = `translate3d(0, ${shift}px, 0)`;
-    });
-  }
-  window.addEventListener('scroll', () => {
-    if (!ticking) { ticking = true; requestAnimationFrame(updateParallax); }
-  }, { passive: true });
-  updateParallax();
-
-  /* ---- 4. Idle "curious baby elephant" doodle ---- */
-  const elephant = document.getElementById('idle-elephant');
-  const headGroup = elephant.querySelector('#head-group');
-  const eyeGroups = elephant.querySelectorAll('.eye-dot');
-  const IDLE_DELAY = 5000;     // ms of no movement before it appears
-  const EYE_MAX_SHIFT = 2.2;   // px — how far the eyes travel toward the cursor
-
-  // Elements the doodle should never appear over (anything with text, a
-  // link, a button, a card, or other real content — "plain background only").
-  const BUSY_SELECTOR = [
-    'a', 'button', 'input', 'textarea', 'select', 'label', 'svg',
-    'p', 'h1', 'h2', 'h3', 'h4', 'span', 'li',
-    '.magnetic', '.nav-logo-container', 'nav',
-    '.gallery-card', '.card-info', '.card-overlay', '.modal', '.modal-content',
-    '.page-eyebrow', '.page-title', '.page-sub', '.footer-nav',
-    '#cursor-glow', '#cursor-dot', '#idle-elephant'
-  ].join(', ');
-
-  let idleTimer = null;
-  let elephantShown = false;
-  let elephantAt = { x: 0, y: 0 };
-  let trackRAF = null, blinkTimer = null, tiltTimer = null;
-
-  function isPlainSpot(x, y) {
-    const target = document.elementFromPoint(x, y);
-    if (!target) return false;
-    return target.closest(BUSY_SELECTOR) === null;
-  }
-
-  function applyEyeTransform(g) {
-    const tx = g.dataset.tx || 0, ty = g.dataset.ty || 0, s = g.dataset.scale || 1;
-    g.style.transform = `translate(${tx}px, ${ty}px) scaleY(${s})`;
-  }
-
-  function trackEyesTo(x, y) {
-    const dx = x - elephantAt.x, dy = y - elephantAt.y;
-    const dist = Math.hypot(dx, dy) || 1;
-    const tx = (dx / dist) * EYE_MAX_SHIFT, ty = (dy / dist) * EYE_MAX_SHIFT;
-    eyeGroups.forEach(g => { g.dataset.tx = tx; g.dataset.ty = ty; applyEyeTransform(g); });
-  }
-
-  // Blinks at irregular intervals for as long as the elephant is on screen.
-  function scheduleBlink() {
-    const delay = 1800 + Math.random() * 3200; // 1.8s – 5s, irregular
-    blinkTimer = setTimeout(() => {
-      eyeGroups.forEach(g => { g.dataset.scale = 0.08; applyEyeTransform(g); });
-      setTimeout(() => {
-        eyeGroups.forEach(g => { g.dataset.scale = 1; applyEyeTransform(g); });
-      }, 100);
-      scheduleBlink();
-    }, delay);
-  }
-
-  // Every so often, tilts its head slightly — reads as curiosity.
-  function scheduleTilt() {
-    const delay = 3200 + Math.random() * 4000;
-    tiltTimer = setTimeout(() => {
-      const angle = (Math.random() > 0.5 ? 1 : -1) * (1.5 + Math.random() * 2);
-      headGroup.style.transform = `rotate(${angle}deg)`;
-      setTimeout(() => { headGroup.style.transform = 'rotate(0deg)'; }, 1300 + Math.random() * 700);
-      scheduleTilt();
-    }, delay);
-  }
-
-  function startEyeBehaviors() {
-    (function trackLoop() {
-      trackEyesTo(mouseX, mouseY);
-      trackRAF = requestAnimationFrame(trackLoop);
-    })();
-    scheduleBlink();
-    scheduleTilt();
-  }
-
-  function stopEyeBehaviors() {
-    if (trackRAF) cancelAnimationFrame(trackRAF);
-    if (blinkTimer) clearTimeout(blinkTimer);
-    if (tiltTimer) clearTimeout(tiltTimer);
-    trackRAF = blinkTimer = tiltTimer = null;
-  }
-
-  function showElephant(x, y) {
-    elephantAt = { x, y };
-    elephant.style.left = x + 'px';
-    elephant.style.top = y + 'px';
-    headGroup.style.transform = 'rotate(0deg)';
-    eyeGroups.forEach(g => { g.dataset.tx = 0; g.dataset.ty = 0; g.dataset.scale = 1; applyEyeTransform(g); });
-    // force reflow so the fade-in transition runs from the reset state
-    void elephant.offsetWidth;
-    elephant.classList.add('visible');
-    elephantShown = true;
-    startEyeBehaviors();
-  }
-
-  function hideElephant(x, y) {
-    if (!elephantShown) return;
-    trackEyesTo(x, y);                      // one last glance toward the cursor...
-    stopEyeBehaviors();
-    elephant.classList.remove('visible');   // ...then fade slowly away
-    elephantShown = false;
-  }
-
-  function resetIdleTimer(x, y) {
-    if (idleTimer) clearTimeout(idleTimer);
-    idleTimer = setTimeout(() => {
-      if (isPlainSpot(x, y)) showElephant(x, y);
-    }, IDLE_DELAY);
-  }
-
-  window.addEventListener('mousemove', e => {
-    if (elephantShown) hideElephant(e.clientX, e.clientY);
-    resetIdleTimer(e.clientX, e.clientY);
-  });
-  window.addEventListener('scroll', () => {
-    if (elephantShown) hideElephant(mouseX, mouseY);
-    resetIdleTimer(mouseX, mouseY);
-  }, { passive: true });
-})();
-</script>
+<script src="logo_gallery.js" defer></script>
 </body>
 </html>
